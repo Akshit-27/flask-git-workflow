@@ -4,7 +4,15 @@
     "version": 1
 }
 {
+<<<<<<< HEAD
     "message": "Main branch API",
     "status": "success",
     "version": 1
+=======
+    "message": "Welcome to Updated Flask API",
+    "status": "success",
+    "version": 2,
+    "developer": "Akshit Agarwal",
+    "project": "Git Workflow Assignment"
+>>>>>>> new_branch
 }
